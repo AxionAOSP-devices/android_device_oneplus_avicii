@@ -60,4 +60,7 @@
     <!-- Whether to use PowerProfile as the primary source for battery design capacity -->
     <bool name="config_use_power_profile_for_battery_capacity">true</bool>
 
+    <!-- Whether Settings should open a separate camera preview during face enrollment -->
+    <bool name="config_face_enroll_hal_owns_camera">true</bool>
+
 </resources>
